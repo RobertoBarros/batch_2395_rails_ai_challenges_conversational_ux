@@ -12,7 +12,8 @@
   <body>
     <%= render "shared/navbar" %>
     <div class="container-fluid">
-      <div class="row" data-controller="toggle teste">
+      <div class="row" data-controller="toggle teste"
+           data-action="turbo:load@document->teste#celebrate turbo:before-cache@document->teste#reset">
         <div class="mt-2 px-4">
           <%= render "shared/sidenav_icons" %>
         </div>
